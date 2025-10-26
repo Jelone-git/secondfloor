@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#B71C1C"
+    tools:context=".SelectFloorActivity">
+
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="257dp"
+        android:layout_height="267dp"
+        android:layout_marginTop="236dp"
+        android:alpha="0.1"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bpsu_logo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.503"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtSelectFloor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SELECT FLOOR"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="80dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnGroundFloor"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="BACOMM GROUND FLOOR"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:background="@drawable/round_btn"
+        android:backgroundTint="@null"
+        app:layout_constraintTop_toBottomOf="@id/txtSelectFloor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSecondFloor"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="BACOMM SECOND FLOOR"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:background="@drawable/round_btn"
+        android:backgroundTint="@null"
+        app:layout_constraintTop_toBottomOf="@id/btnGroundFloor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnThirdFloor"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="BACOMM THIRD FLOOR"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:background="@drawable/round_btn"
+        android:backgroundTint="@null"
+        app:layout_constraintTop_toBottomOf="@id/btnSecondFloor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnFourthFloor"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="BACOMM FOURTH FLOOR"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:background="@drawable/round_btn"
+        android:backgroundTint="@null"
+        app:layout_constraintTop_toBottomOf="@id/btnThirdFloor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnFifthFloor"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="BACOMM FIFTH FLOOR"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:background="@drawable/round_btn"
+        android:backgroundTint="@null"
+        app:layout_constraintTop_toBottomOf="@id/btnFourthFloor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

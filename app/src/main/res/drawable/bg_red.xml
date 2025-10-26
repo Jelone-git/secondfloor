@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#B71C1C"
+                android:endColor="#8B0000"
+                android:angle="270" />
+        </shape>
+    </item>
+
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/bpsu_logo"
+            android:alpha="0.12" />
+    </item>
+</layer-list>
